@@ -2,12 +2,11 @@
 .. title: A Visit to FabLab powered by Orange
 .. slug: fablab-orange
 .. date: 2026-12-26 12:00:00 UTC
-.. tags:
+.. tags: places, warsaw, fablab
 .. category:
 .. link:
 .. description:
 .. type: text
-.. status: private
 -->
 
 Whenever I went for a walk around Targowa street in Warsaw, I saw this uncommon window display in one of the historic buildings: a display of curious 3D prints, some artisan furniture and what seemed like a fully equipped electronics workshop in the background. All of it was behind mysterious signs like "FabLab" or "Centrum Kreatywności" (Creative center). I didn't really know what to expect - is a fablab like a hackerspace? Probably not? But it must be something *fun*, right?
