@@ -67,3 +67,7 @@ I wasn't prepared for the basement. The historic brick ceilings contrasted with 
 I still haven't figured out where I'm going to print my monthly minifigs from Patreon, but I'm certainly going to check out the FabLab's homepage more regularly now, to catch wind of new events coming up. Even if I haven't actively planned any CNC embroidery, an open workshop event just sounds like a refreshing way to spend a free evening, meet some creative people and maybe learn a surprising new skill.
 
 If that sounds like something you'd like to do, make sure to bookmark the [website](https://fablabwarszawa.pl/) and especially the [list of workshops](https://fablabwarszawa.pl/warsztaty). The full agenda for each month is usually printed and taped to the entrance, but I haven't found an online version yet.
+
+<p>
+<img src="/images/IMG_20261209_175647.jpg" alt="small wooden cupboard on wheels with an assortment of decorative gadgets; 3D printed statue of discobolus, a Fab Lab neon, 3D printed mini vise clamp, gears, part of human spine; plywood decorative table saw with on/off switch, smiley stickers, tiny plywood mechanical arm with dangling wires and connectors, a rose embodiery patch">
+</p>
