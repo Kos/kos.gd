@@ -22,6 +22,10 @@ First, some key facts: a fablab is a *kind* of a place (not a network / franchis
 
 This particular lab is officially called ["FabLab powered by Orange"](https://fablabwarszawa.pl/). It is run by [Stowarzyszenie Robisz.to](https://robisz.to/), and the [Orange Foundation](https://fundacja.orange.pl/) is their key sponsor. The FabLab has 10+ full-time members and a few dozen volunteers. They currently occupy a part of [Centrum Kreatywności Targowa](https://cktargowa.pl/), which is a separate entity: a business incubator ran by [Krajowa Izba Gospodarcza](https://kig.pl/). Woah!
 
+<p>
+<img src="/images/fablab/IMG_20261209_174926.jpg" alt="Centrum Kreatywności Targowa courtyard; open area with chairs, presentation area in the background, ceiling with glass and wooden beams, hanging lights and big red star decorations; small balconiess from nearby offices outlooking the courtyeard">
+</p>
+
 <aside>
 CK Targowa itself is an interesting organization: I just learned that in addition to renting out space for businesses, they run <a rel="noopener noreferrer" href="https://cktargowa.pl/szkolenia-dla-rzemieslnikow/">a series of workshops</a> for craftspeople about how to make a living out of your passion. Their venue is a renovated tenement house from the 1800s with an impressive glass-roofed courtyard. The FabLab currently occupies a few rooms at the front of the building and in the basement, each room equipped for a particular workshop theme.
 </aside>
@@ -45,6 +49,10 @@ Then there's the fourth way to get involved: become a [volunteer](https://fablab
 On top of that, the team also runs closed events e.g. for school students.
 
 ## Equipment
+
+<p>
+<img src="/images/IMG_20261209_183019.jpg" alt="row of desks next to red brick wall; desks packed with hardware; a roland camm-1 plotter, two of dgshape srm-20, then some unidentified roland machine; plexi fronts showing some plywood work inside">
+</p>
 
 Last but not least, I must say something about all the hardware I got to see during the tour. I have to say it was much more than I expected! This might be out of date by the time you read it, but just to give you an idea.
 
